@@ -1,0 +1,32 @@
+[
+  [
+    "OrderID",
+    "Product",
+    "Quantity",
+    "Price"
+  ],
+  [
+    "1",
+    "Smartphone",
+    "1",
+    "4500"
+  ],
+  [
+    "2",
+    "Phone",
+    "2",
+    "3200"
+  ],
+  [
+    "3",
+    "Headphones",
+    "1",
+    "3000\u201d"
+  ],
+  [
+    "4",
+    "Online Course",
+    "1",
+    "150"
+  ]
+]
